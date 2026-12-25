@@ -1,0 +1,18 @@
+[package]
+name = "tadam-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "tadam"
+path = "src/main.rs"
+
+[dependencies]
+tadam-core = { path = "../tadam-core" }
+tadam-inject = { path = "../tadam-inject" }
+eframe.workspace = true
+zbus.workspace = true
+log.workspace = true
+env_logger.workspace = true
+libc.workspace = true

@@ -1,0 +1,10 @@
+[package]
+name = "tadam-inject"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tadam-core = { path = "../tadam-core" }
+log.workspace = true
+libc.workspace = true

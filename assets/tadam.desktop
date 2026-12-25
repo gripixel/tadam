@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Tadam
+GenericName=Kısayoldan Metin
+Comment=Genel kısayollarla metin yazan yardımcı (Wayland-native)
+Exec=tadam
+Icon=input-keyboard
+Categories=Utility;Accessibility;DesktopSettings;
+Keywords=tadam;shortcut;text;macro;kısayol;metin;
+StartupNotify=false
+Terminal=false

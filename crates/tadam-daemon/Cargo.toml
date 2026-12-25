@@ -1,0 +1,20 @@
+[package]
+name = "tadam-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "tadam-daemon"
+path = "src/main.rs"
+
+[dependencies]
+tadam-core = { path = "../tadam-core" }
+tadam-inject = { path = "../tadam-inject" }
+tokio.workspace = true
+zbus.workspace = true
+log.workspace = true
+env_logger.workspace = true
+notify.workspace = true
+libc.workspace = true
+evdev.workspace = true
